@@ -5,7 +5,8 @@ Promotion Management Web Application Made as part of the training program of Lea
 This Repository contains the frontend Files.
 
 
-
+## Backend codebase
+https://github.com/Shades-en/PromotionsManagement
 
 ## Tools
 
